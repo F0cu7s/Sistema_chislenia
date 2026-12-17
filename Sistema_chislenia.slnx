@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Sistema_chislenia/Sistema_chislenia.vcxproj" Id="0d19bfd9-1223-4f3a-a86e-2fc7debed003" />
+</Solution>
